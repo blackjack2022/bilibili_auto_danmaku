@@ -1,0 +1,20 @@
+{
+    "room_id": 71002,
+    "interval_range": [
+        5,
+        6
+    ],
+    "messages": [
+        "你好",
+        "666",
+        "哈哈",
+        "开心"
+    ],
+    "account_pool": [
+        {
+            "sessdata": "68c0fef4%2C1774852594%2C8dac0%2Aa1CjBmtWq0i74qQbubB7lj0Ng_J77mk8MVl7rD12Hj5sL6kpt_3Fa6vI1zzjOgG2Fp6psSVkZmclUtaEVnc2VZa2NZNHFpQ21yUVZYLVNidFhvdHdUMDhBSDNibXVWMTNmMjBBQ0RKOFBuMzNIUXA1eXhmd0NuSjJHZHBWVDhQbHgyYjNGRmRWd0d3IIEC",
+            "bili_jct": "7ea9f53e797af56a97b77b83f70e87fd",
+            "dedeuserid": "3546817646037565"
+        }
+    ]
+}

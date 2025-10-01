@@ -1,0 +1,22 @@
+[[source]]
+name = "pypi"
+url = "https://pypi.org/simple"
+verify_ssl = true
+
+[dev-packages]
+# 开发环境依赖（可选）
+pylint = "*"
+black = "*"
+
+[packages]
+# 核心依赖库
+bilibili-api-python = ">=1.0.0"
+# 用于处理JSON配置文件的额外工具（可选）
+python-json-config = "*"
+# 网络请求依赖库（解决弹幕发送失败问题）
+httpx = ">=0.23.0"
+
+[requires]
+python_version = "3.9"
+python_full_version = "3.9.16"
+
